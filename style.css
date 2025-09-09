@@ -1,0 +1,67 @@
+/* Input box styling */
+input {
+    width: 300px;
+    padding: 12px 15px;
+    margin: 15px 0;
+    border: 2px solid #3498db;
+    border-radius: 8px;
+    background: #222;        /* dark bg */
+    color: white;            /* text white */
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
+
+input::placeholder {
+    color: #aaa;             /* placeholder ko light grey */
+    font-weight: bold;
+}
+
+input:focus {
+    outline: none;
+    border-color: #f39c12;   /* focus hone par border orange */
+    box-shadow: 0 0 8px rgba(243, 156, 18, 0.8);
+}
+
+/* Food cards container */
+.food {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center; /* cards center me */
+    align-items: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+/* Each food card */
+.food div {
+    background: #fff;
+    border: 1px solid #ccc;
+    border-radius: 12px;
+    padding: 12px;
+    width: 220px;
+    text-align: center;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+    transition: transform 0.3s, box-shadow 0.3s;
+    cursor: pointer;
+}
+
+.food div:hover {
+    transform: translateY(-5px) scale(1.05);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+}
+
+/* Image inside card */
+.food img {
+    width: 100%;
+    border-radius: 10px;
+    border: 2px solid blue;
+    margin-bottom: 10px;
+}
+
+/* Title */
+.food h3 {
+    font-size: 18px;
+    color: #333;
+    margin-top: 8px;
+    font-weight: bold;
+} 
